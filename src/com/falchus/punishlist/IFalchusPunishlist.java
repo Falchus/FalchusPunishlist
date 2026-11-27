@@ -5,8 +5,8 @@ import java.util.Date;
 import java.util.UUID;
 
 import com.falchus.lib.task.Promise;
+import com.falchus.lib.utils.JsonUtils;
 import com.falchus.lib.utils.http.HTTPRequest;
-import com.google.gson.Gson;
 import com.google.gson.JsonObject;
 
 import lombok.NonNull;
@@ -17,7 +17,7 @@ public interface IFalchusPunishlist {
 		return HTTPRequest.get("https://mc-api." + FalchusPunishlist.website + "/player/" + uuid.toString() + "?ip=" + ip).thenApply(response -> {
 	    	if (response == null || !response.isOk()) return null;
 	    	
-    		JsonObject obj = new Gson().fromJson(response.body(), JsonObject.class);
+    		JsonObject obj = JsonUtils.gson.fromJson(response.body(), JsonObject.class);
     		if (!obj.has("ban")) return null;
     		
 			JsonObject ban = obj.getAsJsonObject("ban");
@@ -47,7 +47,7 @@ public interface IFalchusPunishlist {
 		return HTTPRequest.get("https://mc-api." + FalchusPunishlist.website + "/player/" + uuid.toString() + "?ip=" + ip).thenApply(response -> {
 	    	if (response == null || !response.isOk()) return null;
 	    	
-    		JsonObject obj = new Gson().fromJson(response.body(), JsonObject.class);
+    		JsonObject obj = JsonUtils.gson.fromJson(response.body(), JsonObject.class);
     		if (!obj.has("mute")) return null;
     		
 			JsonObject mute = obj.getAsJsonObject("mute");
