@@ -21,7 +21,8 @@ public class FalchusPunishlist {
 	public static final String prefixPermission = nameLowercase + ".";
 	public static final String noPermissionMessage = prefix + "§cInsufficient permissions!";
 	public static final String website = "falchus.com";
-	public static final String discord = "discord." + website;
+	public static final String websiteGo = "go." + website + "/";
+	public static final String discord = websiteGo + "discord";
 	
 	private static final Set<String> muteCommands = Set.of(
 		"message", "msg", "tell", "whisper",
