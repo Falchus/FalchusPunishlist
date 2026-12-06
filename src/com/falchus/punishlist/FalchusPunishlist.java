@@ -18,7 +18,7 @@ public class FalchusPunishlist {
 	public static final String nameFull = name + "Punishlist";
 	public static final String colorcode = "§f§l";
 	public static final String prefix = "§8» " + colorcode + nameFull + "§r §8┃ §7";
-	public static final String prefixPermission = nameLowercase + ".";
+	public static final String key = nameLowercase + ".";
 	public static final String noPermissionMessage = prefix + "§cInsufficient permissions!";
 	public static final String website = "falchus.com";
 	public static final String websiteGo = "go." + website + "/";
