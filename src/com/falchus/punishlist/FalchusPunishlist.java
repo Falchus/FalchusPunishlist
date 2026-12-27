@@ -25,7 +25,7 @@ public class FalchusPunishlist {
 	public static final String discord = websiteGo + "discord";
 	
 	private static final Set<String> muteCommands = Set.of(
-		"message", "msg", "tell", "whisper",
+		"message", "msg", "tell", "whisper", "w",
 		"reply", "r",
 		"me", "say"
 	);
